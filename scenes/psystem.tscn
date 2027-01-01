@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://bx53vhy6ntqp5"]
+
+[ext_resource type="Script" path="res://scripts/psystem.gd" id="1_ps"]
+[ext_resource type="Texture2D" path="res://assets/ghosts/ghost1.png" id="g1"]
+[ext_resource type="Texture2D" path="res://assets/ghosts/ghost2.png" id="g2"]
+[ext_resource type="Texture2D" path="res://assets/ghosts/ghost3.png" id="g3"]
+[ext_resource type="Texture2D" path="res://assets/ghosts/ghost4.png" id="g4"]
+
+[node name="Ghosts" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_ps")
+
+[node name="Cover" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Back" type="ColorRect" parent="Cover"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.72, 0.72, 0.72, 1)
+
+[node name="Ghost1" type="CPUParticles2D" parent="Cover"]
+position = Vector2(960, 1300)
+amount = 30
+texture = ExtResource("g1")
+lifetime = 6.0
+preprocess = 6.0
+emission_shape = 3
+emission_rect_extents = Vector2(960, 50)
+gravity = Vector2(0, -90)
+
+[node name="Ghost2" type="CPUParticles2D" parent="Cover"]
+position = Vector2(960, 1300)
+amount = 30
+texture = ExtResource("g2")
+lifetime = 6.0
+preprocess = 6.0
+emission_shape = 3
+emission_rect_extents = Vector2(960, 50)
+gravity = Vector2(0, -90)
+
+[node name="Ghost3" type="CPUParticles2D" parent="Cover"]
+position = Vector2(960, 1300)
+amount = 30
+texture = ExtResource("g3")
+lifetime = 6.0
+preprocess = 6.0
+emission_shape = 3
+emission_rect_extents = Vector2(960, 50)
+gravity = Vector2(0, -90)
+
+[node name="Ghost4" type="CPUParticles2D" parent="Cover"]
+position = Vector2(960, 1300)
+amount = 30
+texture = ExtResource("g4")
+lifetime = 6.0
+preprocess = 6.0
+emission_shape = 3
+emission_rect_extents = Vector2(960, 50)
+gravity = Vector2(0, -90)

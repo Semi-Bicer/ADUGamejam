@@ -43,3 +43,9 @@ Yeni bulmaca ve mekanik, yeni görsel, ses, kayıt sistemi, git geçmişini kü�
 ## Kararlar
 - Bölüm sırası sabit, 1→5 (Semih, 2027-01-02).
 - Hedef: jam oyununu cilalayıp oynanabilir hâlini görmek (Semih, 2027-01-02).
+
+## Uygulama notları
+- Kurallar fizik çakışması yerine kare (hücre) tablosuyla işler: `scripts/wave.gd`. Böylece testler bulmacaları oyuncunun hamleleriyle çözebiliyor.
+- Yeni kural: hedefteki parçanın dışarı taşan, kesilmemiş bir bağlantısı varsa bulmaca çözülmüş sayılmaz. Bu olmadan 1. bulmaca hiç kesmeden geçiliyordu.
+- Oyuncu blokların içinden yürüyebilir (jam sürümündeki gibi).
+- Oyuncu ve bıçak her bulmacada hedefin dışında, 6. satırda başlar; jam'deki yer 3-5. bulmacaların hedefinin içindeydi.

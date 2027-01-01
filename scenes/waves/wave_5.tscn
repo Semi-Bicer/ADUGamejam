@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dwuv4c8d46cij"]
+
+[ext_resource type="Script" path="res://scripts/wave.gd" id="1_wave"]
+[ext_resource type="PackedScene" path="res://scenes/puzzle.tscn" id="2_puzzle"]
+[ext_resource type="PackedScene" path="res://scenes/block.tscn" id="3_block"]
+
+[node name="Wave5" type="Node2D"]
+script = ExtResource("1_wave")
+
+[node name="Targets" type="Node2D" parent="."]
+
+[node name="Blocks" type="Node2D" parent="."]
+
+[node name="Puzzle1" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(54, 378)
+
+[node name="Puzzle2" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(162, 162)
+
+[node name="Puzzle3" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(162, 270)
+
+[node name="Puzzle4" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(162, 378)
+
+[node name="Puzzle5" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(270, 270)
+
+[node name="Puzzle6" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(270, 378)
+
+[node name="Puzzle7" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(270, 486)
+
+[node name="Puzzle8" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(378, 162)
+
+[node name="Puzzle9" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(378, 270)
+
+[node name="Puzzle10" parent="Targets" instance=ExtResource("2_puzzle")]
+position = Vector2(378, 378)
+
+[node name="Block1" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(702, 270)
+
+[node name="Block2" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(810, 270)
+
+[node name="Block3" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(810, 378)
+
+[node name="Block4" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(810, 486)
+
+[node name="Block5" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(918, 54)
+
+[node name="Block6" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(918, 162)
+
+[node name="Block7" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(918, 270)
+
+[node name="Block8" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(918, 378)
+
+[node name="Block9" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(918, 486)
+
+[node name="Block10" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(1026, 162)
+
+[node name="Block11" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(1026, 270)
+
+[node name="Block12" parent="Blocks" instance=ExtResource("3_block")]
+position = Vector2(1026, 378)

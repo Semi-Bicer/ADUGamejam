@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Hızlı proje kontrolü: içe aktarma + testler. 0 = geçti. Godot başka yerdeyse: GODOT=/yol ./agent-check
+set -euo pipefail
+cd "$(dirname "$0")"
+godot="${GODOT:-$HOME/dev/gamedev/Godot/Godot_v4.6.1-stable_linux.x86_64/Godot_v4.6.1-stable_linux.x86_64}"
+[ -x "$godot" ] || { echo "agent-check: Godot bulunamadı: $godot" >&2; exit 1; }
+out="$(timeout 120 "$godot" --headless --path . --import 2>&1)" || { echo "$out"; exit 1; }
+code=0
+run="$(timeout 60 "$godot" --headless --path . -s res://tests/test_game.gd 2>&1)" || code=$?
+if [ "$code" -ne 0 ] || grep -qE 'ERROR|WARNING' <<<"$out$run" || ! grep -q 'TESTLER: GECTI' <<<"$run"; then
+	grep -E 'ERROR|WARNING|HATA|TESTLER|  at:' <<<"$out"$'\n'"$run" | head -40
+	echo "agent-check: BAŞARISIZ (çıkış $code)" >&2
+	exit 1
+fi
+echo "agent-check: geçti"
